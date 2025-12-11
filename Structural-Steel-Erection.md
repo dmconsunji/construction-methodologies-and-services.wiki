@@ -1,0 +1,1 @@
+Explains the process for assembling and installing steel structures. Covers lifting plans, bolting/welding procedures, alignment checks, and safety protocols for working at heights.
