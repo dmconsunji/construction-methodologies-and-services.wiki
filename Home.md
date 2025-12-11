@@ -1,4 +1,6 @@
-<img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/15e9c9ba-fd05-4603-be0d-62136aadcce3" />
+
+<img width="612" height="408" alt="image" src="https://github.com/user-attachments/assets/54273f45-e8e6-4363-be7a-1d5bc57d409f" />
+
 
 Welcome to the **construction-methodology-and-services wiki!**
 
