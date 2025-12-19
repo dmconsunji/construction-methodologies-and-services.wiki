@@ -2,10 +2,15 @@ Concrete quality defects come in many different forms. DMCI as a contractor stri
 
 Through the years, DMCI has been asked to take over projects from other contractors to finish the job. Because of this, DMCI has experienced its fair share of fixing concrete defects. Here are some of the major defects one should avoid when pouring concrete:
 
+Dirty Aggregates
+When the ready-mix concrete vendor is not careful about their material handling, dirt can enter the concrete mix and cause dangerous structural defects. The dirt can interfere with how the rebar, cement, sand, and aggregates cure when mixing and pouring concrete, which can cause delamination. 
+
+
 Cracking The most common defect, cracks can range from fine hairline (crazing) to deep structural fissures.
 Causes: Drying shrinkage, thermal expansion and contraction, structural overloading, or foundation settlement.
 
-Spalling and Scaling Spalling is the breaking away of large chunks of concrete, while scaling is the flaking of the surface.
+Spalling and Scaling 
+Spalling is the breaking away of large chunks of concrete, while scaling is the flaking of the surface.
 Causes: The primary causes are freeze-thaw cycles when water is absorbed into the concrete, which expands as it freezes, and the corrosion of embedded steel reinforcement.
 
 Honeycombing These are hollow spaces and cavities within the concrete mass where the cement mortar has failed to fill the gaps between the coarse aggregates.
@@ -19,3 +24,23 @@ Causes: Water and aggressive chemicals (like chlorides or sulfates) penetrating 
 
 Alkali-Aggregate Reactions (AAR) A chemical reaction between the alkalis in cement and certain reactive silica in the aggregates.
 Causes: The reaction forms a gel that expands when it absorbs water, causing internal stress, cracking, and deterioration over time. 
+
+Real world examples of poor concrete workmanship
+
+Example 1: Dirty aggregates and excessive vibration
+
+<img src="https://github.com/user-attachments/assets/84eab88a-3c5e-481b-a44d-6354d593ae89" width="500">
+
+For this project, upon further inspection, DMCI discovered a piece of concrete had chipped off of the wall. DMCI believes this to be due to:
+1. Excessive vibration 
+Notice how all of the stone aggregates are tightly clumped together. DMCI believes this may have been because the person vibrating allowed the vibrator to stay for too long and vibrated the rebar instead of the concrete itself. 
+
+2. Dirty aggregates 
+What was initially thought to be rust turned out to be dirt hardened by the cement. The brown covering the aggregates seen in the photo is dirt that had entered the concrete mix from the previous contractor's vendor.
+
+![pic 4](https://github.com/user-attachments/assets/84eab88a-3c5e-481b-a44d-6354d593ae89)
+![pic 5](https://github.com/user-attachments/assets/845cb827-df4a-4e70-8cd6-76397adb82ec)
+![ic 2](https://github.com/user-attachments/assets/23676f85-46fe-4ccc-9223-4a6580bbebbd)
+![pic 1](https://github.com/user-attachments/assets/1d2c1b00-1d92-4198-bb9a-df8e893fc936)
+![pic 3](https://github.com/user-attachments/assets/28a33822-eb1e-4957-9816-6e8bb5c69287)
+
