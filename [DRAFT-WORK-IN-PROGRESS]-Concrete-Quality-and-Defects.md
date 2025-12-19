@@ -27,16 +27,21 @@ Causes: The reaction forms a gel that expands when it absorbs water, causing int
 
 Real world examples of poor concrete workmanship
 
+***
+
 Example 1: Dirty aggregates and excessive vibration
+
 
 <img src="https://github.com/user-attachments/assets/1d2c1b00-1d92-4198-bb9a-df8e893fc936" width="500">
 
 For this project, upon further inspection, DMCI discovered a piece of concrete had chipped off of the wall. DMCI believes this to be due to:
 1. Excessive vibration 
-Notice how all of the stone aggregates are tightly clumped together. DMCI believes this may have been because the person vibrating allowed the vibrator to stay for too long and vibrated the rebar instead of the concrete itself. 
+Notice how all of the stone aggregates near the bottom of the picture are tightly clumped together. DMCI believes this may have been because the person vibrating allowed the vibrator to stay for too long and vibrated the rebar instead of the concrete itself. 
 
 2. Dirty aggregates 
-What was initially thought to be rust turned out to be dirt hardened by the cement. The brown covering the aggregates seen in the photo is dirt that had entered the concrete mix from the previous contractor's vendor.
+What was initially thought to be rust turned out to be dirt hardened by the cement. The brown covering the aggregates seen in the photo is dirt that had entered the concrete mix from the previous contractor's vendor. This prevents the cement from properly bonding all of the ingredients in the concrete together.
+
+***
 
 ![pic 4](https://github.com/user-attachments/assets/84eab88a-3c5e-481b-a44d-6354d593ae89)
 ![pic 5](https://github.com/user-attachments/assets/845cb827-df4a-4e70-8cd6-76397adb82ec)
