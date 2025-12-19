@@ -29,7 +29,7 @@ Real world examples of poor concrete workmanship
 
 Example 1: Dirty aggregates and excessive vibration
 
-<img src="https://github.com/user-attachments/assets/84eab88a-3c5e-481b-a44d-6354d593ae89" width="500">
+<img src="https://github.com/user-attachments/assets/1d2c1b00-1d92-4198-bb9a-df8e893fc936" width="500">
 
 For this project, upon further inspection, DMCI discovered a piece of concrete had chipped off of the wall. DMCI believes this to be due to:
 1. Excessive vibration 
