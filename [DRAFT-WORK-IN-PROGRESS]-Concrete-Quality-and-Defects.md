@@ -2,12 +2,15 @@ Concrete quality defects come in many different forms. DMCI as a contractor stri
 
 Through the years, DMCI has been asked to take over projects from other contractors to finish the job. Because of this, DMCI has experienced its fair share of fixing concrete defects. Here are some of the major defects one should avoid when pouring concrete:
 
+**Excessive Vibration**
+Concrete must be vibrated. However, there is a range of time for how long concrete must be vibrated for. The vibration time at each point depends on many different factors like the type of concrete and vibrator. DMCI cannot give a specific time range as it will depend on the slump of concrete being used. For just one example, a massive concrete mat foundation may have workers using an internal vibrator for around 5-15 seconds per area. Each area of vibration should also be determined by the contractor; each cycle of vibration may be good for only a 1-meter diameter circle around the vibrator. 
+
 **Dirty Aggregates**
-When the ready-mix concrete vendor is not careful about their material handling, dirt can enter the concrete mix and cause dangerous structural defects. The dirt can interfere with how the rebar, cement, sand, and aggregates cure when mixing and pouring concrete, which can cause delamination. 
+When the ready-mix concrete vendor is not careful about their material handling, dirt can enter the concrete mix and cause dangerous structural defects. Dirt most commonly enters the ready-mix if their plant and equipment is not clean. The dirt will interfere with how the rebar, cement, sand, and aggregates cure when mixing and pouring concrete and can cause delamination as shown in the examples below.
 
 
 **Cracking **
-The most common defect, cracks can range from fine hairline cracks (crazing) to deep structural fissures.
+The most common "defect", cracking, can range from fine hairline cracks (crazing) to deep structural fissures. 
 Causes: Drying shrinkage, thermal expansion and contraction, structural overloading, or foundation settlement.
 
 **Spalling and Scaling **
