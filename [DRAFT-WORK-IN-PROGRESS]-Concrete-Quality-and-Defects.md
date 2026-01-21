@@ -38,7 +38,7 @@ Real world examples of poor concrete workmanship
 
 <img src="https://github.com/user-attachments/assets/1d2c1b00-1d92-4198-bb9a-df8e893fc936" width="500">
 
-For this project, upon further inspection, DMCI discovered a piece of concrete had chipped off of the wall. DMCI believes this to be due to:
+For this project, on first inspection everything seemed OK. However, after manually chipping questionable cracks and honeycombed locations, DMCI discovered that the concrete easily chipped off because of poor binding with the cement. DMCI believes this to be due to:
 1. Excessive vibration 
 
 Notice how all of the stone aggregates near the bottom of the picture are tightly clumped together. DMCI believes this may have been because the person vibrating allowed the vibrator to stay for too long and vibrated the rebar instead of the concrete itself. 
