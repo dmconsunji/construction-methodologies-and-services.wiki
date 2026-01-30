@@ -16,7 +16,10 @@ Cracks caused by pours: After a pour, concrete must be kept wet with burlap sack
 
 Cracks after pours: After concrete has properly cured, cracks can still form; this can be due to structural overloading, thermal expansion and contraction, or foundation settlement. Foundation settlement is a serious issue, and structural engineers must be consulted on the proper methodologies to fix and repair the root cause (settlement) and the symptoms (cracking).
 
+**Improper Rebar Spacing **
+Rebar spacing can be a major cause for concrete defects after pouring. If the aggregate size chosen and the rebar spacing do not match, the aggregates can clog due to the tight rebar spacing, and the ready-mix concrete will not properly flow to all sections of the site prepped for pouring. This is the suspect for some of the pictures below. 
 
+**Concrete Slump**
 
 **Spalling and Scaling **
 Spalling is the breaking away of large chunks of concrete, while scaling is the flaking of the surface.
