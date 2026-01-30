@@ -10,8 +10,13 @@ When the ready-mix concrete vendor is not careful about their material handling,
 
 
 **Cracking **
-The most common "defect", cracking, can range from fine hairline cracks (crazing) to deep structural fissures. 
-Causes: Drying shrinkage, thermal expansion and contraction, structural overloading, or foundation settlement.
+The most common "defect", cracking, can range from fine hairline cracks to deep structural fissures. 
+
+Cracks caused by pours: After a pour, concrete must be kept wet with burlap sacks while it is drying, especially for thick pours and if the weather outside is sunny and hot. This is to prevent the outer layer of concrete from drying at a different rate than the inner layers, which can cause cracking and create structural defects in the pour. Sometimes for thick mat foundation pours, designers will require sacrificial cooling pipes to be installed into the mat foundation to control the heat of hydration as the concrete cures. Other times, especially in the Philippines, ice and/or chilled water may be used to keep the concrete cool while it is being transported to the jobsite as construction managers, consultants, or owners, may mandate that concrete must be below a certain temperature otherwise it is not allowed to be poured and will be rejected at the cost of the contractor. 
+
+Cracks after pours: After concrete has properly cured, cracks can still form; this can be due to structural overloading, thermal expansion and contraction, or foundation settlement. Foundation settlement is a serious issue, and structural engineers must be consulted on the proper methodologies to fix and repair the root cause (settlement) and the symptoms (cracking).
+
+
 
 **Spalling and Scaling **
 Spalling is the breaking away of large chunks of concrete, while scaling is the flaking of the surface.
@@ -27,6 +32,9 @@ Causes: Improper finishing techniques, such as finishing the surface while bleed
 Corrosion of Reinforcement This is the most common cause of concrete deterioration in the long term.
 
 Causes: Water and aggressive chemicals (like chlorides or sulfates) penetrating the concrete cover and causing the steel rebar to rust. The rust expands, creating internal pressure that leads to cracking and spalling of the surrounding concrete.
+
+**Unintended Cold Joints** 
+The timing of a concrete pour is critical. Once a pour requires multiple mixers, the logistics team of the contractor (for 99% of DMCI projects, DMCI supplies its own concrete) _must_ absolutely ensure that there are enough trucks to service the required quantity and that the trucks arrive on time and wait in line for the concrete pump to ensure that the intended pour is monolithic (one single piece) in nature. There are extremely rare instances where the next truck in line encounters problems, and the first pour dries out before the next pour arrives. These problems must be consulted with to the structural engineer if such mistakes are acceptable. For some, like columns on top of slabs, cold joints are purposeful, cannot be avoided, and accounted for in the structural design.
 
 Alkali-Aggregate Reactions 
 A chemical reaction between the alkalis in cement and certain reactive silica in the aggregates.
@@ -49,6 +57,8 @@ Notice how all of the stone aggregates near the bottom of the picture are tightl
 2. Dirty aggregates 
 
 What was initially thought to be rust turned out to be dirt hardened by the cement. The brown covering the aggregates seen in the photo is dirt that had entered the concrete mix from the previous contractor's vendor. This prevents the cement from properly bonding all of the ingredients in the concrete together.
+
+E
 
 ***
 
