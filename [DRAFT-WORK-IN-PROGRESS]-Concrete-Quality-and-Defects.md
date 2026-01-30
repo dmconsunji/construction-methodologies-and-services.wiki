@@ -67,6 +67,6 @@ E
 
 ![pic 4](https://github.com/user-attachments/assets/84eab88a-3c5e-481b-a44d-6354d593ae89)
 ![pic 5](https://github.com/user-attachments/assets/845cb827-df4a-4e70-8cd6-76397adb82ec)
-![ic 2](https://github.com/user-attachments/assets/23676f85-46fe-4ccc-9223-4a6580bbebbd)
+![pic 2](https://github.com/user-attachments/assets/23676f85-46fe-4ccc-9223-4a6580bbebbd)
 ![pic 3](https://github.com/user-attachments/assets/28a33822-eb1e-4957-9816-6e8bb5c69287)
 
