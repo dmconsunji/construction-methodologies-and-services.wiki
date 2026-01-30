@@ -61,6 +61,8 @@ Notice how all of the stone aggregates near the bottom of the picture are tightl
 
 What was initially thought to be rust turned out to be dirt hardened by the cement. The brown covering the aggregates seen in the photo is dirt that had entered the concrete mix from the previous contractor's vendor. This prevents the cement from properly bonding all of the ingredients in the concrete together.
 
+***
+
 **Example 2: Tight Rebar Spacing**
 If you notice in the pictures below, the rebar spacing is so tight that the aggregate cannot flow to the proper location underneath the rebar, which would have been held in place by the formworks while curing. If the aggregates cannot flow to the rebar, the aggregates start clumping, and only the cement and sand (if any) will flow to the said area, which means that concrete, which is supposed to be as close to homogenous as possible, is now segregated. The concrete will not perform properly. 
 
@@ -71,6 +73,5 @@ If you notice in the pictures below, the rebar spacing is so tight that the aggr
 
 ![pic 4](https://github.com/user-attachments/assets/84eab88a-3c5e-481b-a44d-6354d593ae89)
 ![pic 5](https://github.com/user-attachments/assets/845cb827-df4a-4e70-8cd6-76397adb82ec)
-![pic 2](https://github.com/user-attachments/assets/07d60524-2077-49e3-977c-e8fc6b0ee3a3)
-![pic 3](https://github.com/user-attachments/assets/28a33822-eb1e-4957-9816-6e8bb5c69287)
+
 
