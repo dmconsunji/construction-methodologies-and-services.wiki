@@ -3,13 +3,16 @@ Concrete quality defects come in many different forms. DMCI as a contractor stri
 Through the years, DMCI has been asked to take over projects from other contractors to finish the job. Because of this, DMCI has experienced its fair share of fixing concrete defects. Here are some of the major defects one should avoid when pouring concrete:
 
 **Excessive Vibration**
+
 Concrete must be vibrated. However, there is a range of time for how long concrete must be vibrated for. The vibration time at each point depends on many different factors like the type of concrete and vibrator. DMCI cannot give a specific time range as it will depend on the slump of concrete being used. For just one example, a massive concrete mat foundation may have workers using a very strong internal vibrator for around 5 seconds per area. Each area of vibration should also be determined by the contractor; each cycle of vibration may be good for only a 1-meter diameter circle around the vibrator. 
 
 **Dirty Aggregates**
+
 When the ready-mix concrete vendor is not careful about their material handling, dirt can enter the concrete mix and cause dangerous structural defects. Dirt most commonly enters the ready-mix if their plant and equipment is not clean. The dirt will interfere with how the rebar, cement, sand, and aggregates cure when mixing and pouring concrete and can cause delamination as shown in the examples below.
 
 
 **Cracking**
+
 The most common "defect", cracking, can range from fine hairline cosmetic cracks to deep structural cracks. 
 
 Cracks caused by pours: After a pour, concrete must be kept wet with burlap sacks while it is drying, especially for thick pours and if the weather outside is sunny and hot. This is to prevent the outer layer of concrete from drying at a different rate than the inner layers, which can cause cracking and create structural defects in the pour. Sometimes for thick mat foundation pours, designers will require sacrificial cooling pipes to be installed into the mat foundation to control the heat of hydration as the concrete cures. Other times, especially in the Philippines, ice and/or chilled water may be used to keep the concrete cool while it is being transported to the jobsite as construction managers, consultants, or owners, may mandate that concrete must be below a certain temperature otherwise it is not allowed to be poured and will be rejected at the cost of the contractor. 
@@ -18,9 +21,11 @@ Cracks after pours: After concrete has properly cured, cracks can still form; th
 
 
 **Improper Rebar Spacing**
+
 Rebar spacing can be a major cause for concrete defects after pouring. If the aggregate size chosen and the rebar spacing do not match, the aggregates can clog due to the tight rebar spacing, and the ready-mix concrete will not properly flow to all sections of the site prepped for pouring. This is the suspect for some of the pictures below. 
 
 **Concrete Slump**
+
 Concrete that is:
 
 1. Mixed with the wrong formula and admixtures
@@ -29,14 +34,17 @@ Concrete that is:
 Can cause serious structural defects in slabs and columns. Concrete that has zero slump will not flow properly into the tiny spaces where it is required to fill, such as in between rebar and at the bottom of one's formworks. On the other hand, concrete with too much slump can cause the aggregates to separate, the strength to decrease, and water to rise to the top while curing.
 
 **Spalling and Scaling**
+
 Spalling is the breaking away of large chunks of concrete, while scaling is the flaking of the surface.
 Causes: The primary causes in the Philippines is poor concrete cover that allows water into the rebar. This water causes the rebar to rust, expand, and break chunks of concrete off of the member.
 
 **Honeycomb**
+
 These are hollow spaces and cavities within the concrete mass where the cement mortar has failed to fill the gaps between the coarse aggregates.
 Causes: Insufficient vibration or compaction during placement, poor workability, or an improper mix design. This significantly reduces load-bearing capacity and allows moisture to penetrate, causing rebar corrosion.
 
 **Delamination and Blistering** 
+
 This occurs when a thin top layer of concrete separates from the underlying material. Blisters are smaller raised areas caused by trapped air or water.
 Causes: Improper finishing techniques, such as finishing the surface while bleed water is still rising or before the underlying concrete has settled.
 Corrosion of Reinforcement This is the most common cause of concrete deterioration in the long term.
@@ -44,6 +52,7 @@ Corrosion of Reinforcement This is the most common cause of concrete deteriorati
 Causes: Water and aggressive chemicals (like chlorides or sulfates) penetrating the concrete cover and causing the steel rebar to rust. The rust expands, creating internal pressure that leads to cracking and spalling of the surrounding concrete.
 
 **Unintended Cold Joints** 
+
 The timing of a concrete pour is critical. Once a pour requires multiple mixers, the logistics team of the contractor (for 99% of DMCI projects, DMCI supplies its own concrete) _must_ absolutely ensure that there are enough trucks to service the required quantity and that the trucks arrive on time and wait in line for the concrete pump to ensure that the intended pour is monolithic (one single piece) in nature. There are extremely rare instances where the next truck in line encounters problems, and the first pour dries out before the next pour arrives. These problems must be consulted with to the structural engineer if such mistakes are acceptable. For some, like columns on top of slabs, cold joints are purposeful, cannot be avoided, and accounted for in the structural design.
 
 Alkali-Aggregate Reactions 
