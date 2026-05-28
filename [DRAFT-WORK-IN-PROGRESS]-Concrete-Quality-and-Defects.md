@@ -33,23 +33,16 @@ Concrete that is:
 
 Can cause serious structural defects in slabs and columns. Concrete that has zero slump will not flow properly into the tiny spaces where it is required to fill, such as in between rebar and at the bottom of one's formworks. On the other hand, concrete with too much slump can cause the aggregates to separate, the strength to decrease, and water to rise to the top while curing.
 
-**Spalling and Scaling**
+**Spalling and Delamination**
 
-Spalling is the breaking away of large chunks of concrete, while scaling is the flaking of the surface.
-Causes: The primary causes in the Philippines is poor concrete cover that allows water into the rebar. This water causes the rebar to rust, expand, and break chunks of concrete off of the member.
+Spalling is the breaking away of large chunks of concrete due to water entering the concrete and rusting the rebars. The rusted rebars expand beyond their original size, and this expansion is stronger than the bonds between concrete and rebar, which causes chunks of concrete to break off. 
 
 **Honeycomb**
 
 These are hollow spaces and cavities within the concrete mass where the cement mortar has failed to fill the gaps between the coarse aggregates.
 Causes: Insufficient vibration or compaction during placement, poor workability, or an improper mix design. This significantly reduces load-bearing capacity and allows moisture to penetrate, causing rebar corrosion.
 
-**Delamination and Blistering** 
 
-This occurs when a thin top layer of concrete separates from the underlying material. Blisters are smaller raised areas caused by trapped air or water.
-Causes: Improper finishing techniques, such as finishing the surface while bleed water is still rising or before the underlying concrete has settled.
-Corrosion of Reinforcement This is the most common cause of concrete deterioration in the long term.
-
-Causes: Water and aggressive chemicals (like chlorides or sulfates) penetrating the concrete cover and causing the steel rebar to rust. The rust expands, creating internal pressure that leads to cracking and spalling of the surrounding concrete.
 
 **Unintended Cold Joints** 
 
