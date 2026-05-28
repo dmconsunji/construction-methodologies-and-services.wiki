@@ -22,7 +22,12 @@ Rebar spacing can be a major cause for concrete defects after pouring. If the ag
 **Concrete Slump**
 Concrete that is:
 
-**Spalling and Scaling **
+1. Mixed with the wrong formula and admixtures
+2. Sat in the mixer for too long
+
+Can cause serious structural defects in slabs and columns. Concrete that has zero slump will not flow properly into the tiny spaces where it is required to fill, such as in between rebar and at the bottom of one's formworks. On the other hand, concrete with too much slump can cause the aggregates to separate, the strength to decrease, and water to rise to the top while curing.
+
+**Spalling and Scaling**
 Spalling is the breaking away of large chunks of concrete, while scaling is the flaking of the surface.
 Causes: The primary causes in the Philippines is poor concrete cover that allows water into the rebar. This water causes the rebar to rust, expand, and break chunks of concrete off of the member.
 
