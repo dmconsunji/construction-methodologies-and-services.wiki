@@ -55,11 +55,11 @@ Causes: Water and aggressive chemicals (like chlorides or sulfates) penetrating 
 
 The timing of a concrete pour is critical. Once a pour requires multiple mixers, the logistics team of the contractor (for 99% of DMCI projects, DMCI supplies its own concrete) _must_ absolutely ensure that there are enough trucks to service the required quantity and that the trucks arrive on time and wait in line for the concrete pump to ensure that the intended pour is monolithic (one single piece) in nature. There are extremely rare instances where the next truck in line encounters problems, and the first pour dries out before the next pour arrives. These problems must be consulted with to the structural engineer if such mistakes are acceptable. For some, like columns on top of slabs, cold joints are purposeful, cannot be avoided, and accounted for in the structural design.
 
-Alkali-Aggregate Reactions 
-A chemical reaction between the alkalis in cement and certain reactive silica in the aggregates.
-Causes: The reaction forms a gel that expands when it absorbs water, causing internal stress, cracking, and deterioration over time. 
 
-Real world examples of poor concrete workmanship
+
+***
+
+**Real world examples of poor concrete workmanship**
 
 ***
 
