@@ -10,7 +10,7 @@ When the ready-mix concrete vendor is not careful about their material handling,
 
 
 **Cracking**
-The most common "defect", cracking, can range from fine hairline cracks to deep structural fissures. 
+The most common "defect", cracking, can range from fine hairline cosmetic cracks to deep structural cracks. 
 
 Cracks caused by pours: After a pour, concrete must be kept wet with burlap sacks while it is drying, especially for thick pours and if the weather outside is sunny and hot. This is to prevent the outer layer of concrete from drying at a different rate than the inner layers, which can cause cracking and create structural defects in the pour. Sometimes for thick mat foundation pours, designers will require sacrificial cooling pipes to be installed into the mat foundation to control the heat of hydration as the concrete cures. Other times, especially in the Philippines, ice and/or chilled water may be used to keep the concrete cool while it is being transported to the jobsite as construction managers, consultants, or owners, may mandate that concrete must be below a certain temperature otherwise it is not allowed to be poured and will be rejected at the cost of the contractor. 
 
@@ -76,6 +76,9 @@ If you notice in the pictures below, the rebar spacing is so tight that the aggr
 ![pic 3](https://github.com/user-attachments/assets/28a33822-eb1e-4957-9816-6e8bb5c69287)
 
 ***
+
+**Exact Reasons for Defect Unknown**
+For the below pictures, DMCI could not conclusively determine the reason why the concrete mix failed. Perhaps the previous contractor did not have enough concrete cover for the slab, perhaps the mix was wrong, and perhaps they did not use a tremi pipe when pouring the second lift. Nevertheless, under DMCI supervision, DMCI contacted a specialty concrete repair subcontractor to repair the works. The methodology for almost all defects was the same: chip all of the loose concrete until structurally sound concrete was exposed, thoroughly clean the affected area, and then use a specialized repair mortar to fill in the patches of missing concrete. Ultimately, the water retaining structure was able to pass the leak tests for the client. 
 
 ![pic 4](https://github.com/user-attachments/assets/84eab88a-3c5e-481b-a44d-6354d593ae89)
 ![pic 5](https://github.com/user-attachments/assets/845cb827-df4a-4e70-8cd6-76397adb82ec)
