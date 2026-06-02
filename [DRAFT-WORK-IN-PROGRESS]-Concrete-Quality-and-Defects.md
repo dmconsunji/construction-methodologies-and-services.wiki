@@ -1,4 +1,4 @@
-Concrete quality defects come in many different forms. DMCI as a contractor strives to make sure that none of its projects have any concrete defects at all. 
+[Concrete](https://github.com/dmconsunji/construction-methodologies-and-services/wiki/Concrete/_edit) quality defects come in many different forms. DMCI as a contractor strives to make sure that none of its projects have any concrete defects at all. 
 
 Through the years, DMCI has been asked to take over projects from other contractors to finish the job. Because of this, DMCI has experienced its fair share of fixing concrete defects. Here are some of the major defects one should avoid when pouring concrete:
 
