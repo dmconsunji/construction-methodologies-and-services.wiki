@@ -9,7 +9,7 @@ The term "rubcon" is a Philippines specific term often used in the same sentence
 
 <img width="500" alt="viber_image_2026-06-02_12-52-39-2361" src="https://github.com/user-attachments/assets/eecef697-27cd-4d09-8625-e2004ec326da" />
 
-Visible in the picture above are bugholes, minor honeycombs, and concrete "fins" caused by concrete leaking at the joints of the formworks. All aesthetic defects were rectified as shown in the following photos.
+Visible in the picture above are bugholes, minor honeycombs, and concrete "fins" caused by concrete leaking at the joints of the formworks. All aesthetic defects were rectified, and a different example of rubcon is shown in the third photo.
 
 ***
 
@@ -17,3 +17,5 @@ Visible in the picture above are bugholes, minor honeycombs, and concrete "fins"
 
 ***
 <img width="500" alt="viber_image_2026-06-02_12-52-55-564" src="https://github.com/user-attachments/assets/76d92977-21d6-49dc-9b90-5a9d9d39a3e1" />
+
+For this particular project, DMCI had to spend significantly more time to correct the finish of the soffit as the quality of the off-form finish was not acceptable to neither DMCI nor the client. 
