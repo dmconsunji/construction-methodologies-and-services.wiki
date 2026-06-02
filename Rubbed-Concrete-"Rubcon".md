@@ -1,4 +1,4 @@
-The term "rubcon" is a Philippines specific term often used in the same sentence and line item as the term "making good". Rubcon refers to the manual act of grinding down concrete's aesthetic defects that are caused by:
+The term "rubcon" is a Philippines specific term often used in the same sentence and line item as the term "making good". Rubcon stands for rubbed concrete and refers to the manual act of grinding down concrete's aesthetic defects that are caused by:
 
 1. Bugholes
 2. Minor Honeycombs
